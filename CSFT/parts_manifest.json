@@ -1,0 +1,87 @@
+{
+  "filename": "CSFT_COMPLETE_ALL_VERSIONS.zip",
+  "size": 1365418851,
+  "sha256": "15580379893f8bc38d1583f67ba0f74b743b6e100c4d4f833f8179334e2c02d4",
+  "parts": [
+    {
+      "name": "CSFT.zip.part001",
+      "size": 90000000,
+      "sha256": "7c762b078ba20f4b46ddc0be33d47bbc89ff09332ba5b6db13141c639d71614a"
+    },
+    {
+      "name": "CSFT.zip.part002",
+      "size": 90000000,
+      "sha256": "431fabc0d5a27e9b2ce9c4f7b005bc4c313497766372cbea0d4aedb4363795ec"
+    },
+    {
+      "name": "CSFT.zip.part003",
+      "size": 90000000,
+      "sha256": "e2d4d5b1c37b676d1e0fda9deb666e116cfa47eca34447188459901727963697"
+    },
+    {
+      "name": "CSFT.zip.part004",
+      "size": 90000000,
+      "sha256": "2af17bd9e69ddd82d2fd7b7c5ab79ad92cb50372621ef1afb72888fa08809c7b"
+    },
+    {
+      "name": "CSFT.zip.part005",
+      "size": 90000000,
+      "sha256": "1181bd718977d53f2ce700763f792d7f8e3731ceb1eb770e6c46bf6fdd4a0da7"
+    },
+    {
+      "name": "CSFT.zip.part006",
+      "size": 90000000,
+      "sha256": "f02838f7b14b839d42963b33b6b9fa7465e68f7e4e609384f9d308eb78454d72"
+    },
+    {
+      "name": "CSFT.zip.part007",
+      "size": 90000000,
+      "sha256": "5f0cbd39c3ee1d21e7e60da928fbbd3d2ebfe8a4c49e685906dc6f970ac4f8f1"
+    },
+    {
+      "name": "CSFT.zip.part008",
+      "size": 90000000,
+      "sha256": "adc34ee009718dc5c670066c9f951629068931f00052c160a0a883abf9986bdd"
+    },
+    {
+      "name": "CSFT.zip.part009",
+      "size": 90000000,
+      "sha256": "e072cd70c6284461072bb112a1f91244d9b78d71a9663d5db1f3765faaa8da16"
+    },
+    {
+      "name": "CSFT.zip.part010",
+      "size": 90000000,
+      "sha256": "1d9115f7eb32eb9ae577e008be3d65379caf5ea6cc2336b53e17086b0daa3336"
+    },
+    {
+      "name": "CSFT.zip.part011",
+      "size": 90000000,
+      "sha256": "321b8b606d6efd6468abccbc6e5bd19db659f8021c6b860c5d9fde62fbdc725f"
+    },
+    {
+      "name": "CSFT.zip.part012",
+      "size": 90000000,
+      "sha256": "f851e21773679bd978c911446ba00d1d04fd898ce14e190d468586fbe6549c7e"
+    },
+    {
+      "name": "CSFT.zip.part013",
+      "size": 90000000,
+      "sha256": "f1d0349e85bc81ba52c69dbba4910bb25e01ee47799675ef98c60b1d19b3934b"
+    },
+    {
+      "name": "CSFT.zip.part014",
+      "size": 90000000,
+      "sha256": "b658d28535ab40bb8c4f0c6bbd909b398218de7eaf57073238fcb85b37c77e88"
+    },
+    {
+      "name": "CSFT.zip.part015",
+      "size": 90000000,
+      "sha256": "383101d153913134c2428364a53f0b0243f2c38574971b78118efb9079cd7e62"
+    },
+    {
+      "name": "CSFT.zip.part016",
+      "size": 15418851,
+      "sha256": "b6ee93cafda7ca332de3700c42a300c5170b1fdf2aedd2221701e40e1818d266"
+    }
+  ]
+}
