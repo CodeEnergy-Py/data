@@ -1,0 +1,69 @@
+{
+  "schema": "csft-zip-base64-v1",
+  "status": "All ten local volumes encoded and verified; bulk JSON payloads not uploaded. The repository contains a small verified Base64 JSON sample only.",
+  "original_size_bytes": 1365559192,
+  "json_payload_size_bytes": 1820758081,
+  "parts": 51,
+  "volumes": [
+    {
+      "filename": "CSFT_Volume_01_Research_and_Standalone.zip",
+      "size_bytes": 98040986,
+      "sha256": "59e85f575e63a60613360b70c2566138d0f347b184d2d02c57a96c4d2e1d7e2e",
+      "parts": 4
+    },
+    {
+      "filename": "CSFT_Volume_02_Toolkits_v0.1_to_v0.12.zip",
+      "size_bytes": 91407333,
+      "sha256": "eb003f86fbc37ce8f846af0dd6b9cf6c8cc64184f50084403bd824244aefb80a",
+      "parts": 4
+    },
+    {
+      "filename": "CSFT_Volume_03_Toolkits_v0.13_to_v0.15.zip",
+      "size_bytes": 152556828,
+      "sha256": "26c3b922119110287f3c679f4805d3466a0584c7fd5a3ceb56470203926e8f5d",
+      "parts": 6
+    },
+    {
+      "filename": "CSFT_Volume_04_Checkpoints_v0.13_and_v0.15_1M.zip",
+      "size_bytes": 136063944,
+      "sha256": "e7573d6cc81691442d4ae07ab0a3e53e7cb14a059e2c54c346354ee045f2220a",
+      "parts": 5
+    },
+    {
+      "filename": "CSFT_Volume_05_Checkpoints_v0.14.zip",
+      "size_bytes": 179625188,
+      "sha256": "f6e60026529298eaffeab1d5addd474f49d95f5764a86124fb8c240bd41d4cd3",
+      "parts": 6
+    },
+    {
+      "filename": "CSFT_Volume_06_Checkpoints_v0.15_5M.zip",
+      "size_bytes": 80818274,
+      "sha256": "02a6f44e25a87a185227587adc24116f2a69ed480dfb08b8d81f2cf03313afe0",
+      "parts": 3
+    },
+    {
+      "filename": "CSFT_Volume_07_Checkpoints_v0.15_10M.zip",
+      "size_bytes": 161434806,
+      "sha256": "edd43d22e436c8131daf8491d824aa5d7b799a18cc2cb9e7a38545bc1992079f",
+      "parts": 6
+    },
+    {
+      "filename": "CSFT_Volume_08_Checkpoints_v0.15_20M_Anchor_Standard.zip",
+      "size_bytes": 160388122,
+      "sha256": "527aa3012c26a83933e2ea0d68ca0df0b0380ee9643a86c93b4aba960d430634",
+      "parts": 6
+    },
+    {
+      "filename": "CSFT_Volume_09_Checkpoints_v0.15_20M_Random_CSFT.zip",
+      "size_bytes": 160387946,
+      "sha256": "a8692cad284dc106d7bdeb6b893eb834229532633da14562064abb170feb1a20",
+      "parts": 6
+    },
+    {
+      "filename": "CSFT_Volume_10_Final_1M_5M_10M_20M.zip",
+      "size_bytes": 144835765,
+      "sha256": "590080216996b43a39e5d61db3dc67d948d1db3f26df8c455b9ca39e4dfe5f2d",
+      "parts": 5
+    }
+  ]
+}
