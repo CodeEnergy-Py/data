@@ -1,0 +1,82 @@
+{
+  "archive": "ALL_RESEARCH.zip",
+  "size": 1584441903,
+  "sha256": "b02a6575babb371c138c32b02678d590d307380a599ddcf1afc4a0bc67099982",
+  "parts": [
+    {
+      "name": "ALL_RESEARCH.zip.part01",
+      "size": 105629461,
+      "sha256": "54c5b421573a6d139096740c432ffe9a9544271e4a4e8fc884e4cd336ba50148"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part02",
+      "size": 105629461,
+      "sha256": "61370b4a90d76da259117d784cf765689a01fe3c90a41828939f199781fac211"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part03",
+      "size": 105629461,
+      "sha256": "192b9daa7352b90b9a232684cb2ed2c23622a874c381344c16aec83e44138ba5"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part04",
+      "size": 105629461,
+      "sha256": "8bd328dd38b32bda124d1997d599788387e4f8592da027ebcb85950afa84563c"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part05",
+      "size": 105629461,
+      "sha256": "d8dbbe062d6b2f9e5b1181a4ecc8c029417ad0bd22062492e2ab052ae99f1025"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part06",
+      "size": 105629461,
+      "sha256": "9ef55a8e7c25c5afdca035728cd60625fe4b6ed603fdc290604137890551b5ff"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part07",
+      "size": 105629461,
+      "sha256": "51998cc636dc1c8a9e6d0165786e10a315f753ce3496f298374b068e683ec801"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part08",
+      "size": 105629461,
+      "sha256": "43b52af373149a5ffe1081a7116731b6c585d17051d29d54eb56be7dc710458a"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part09",
+      "size": 105629461,
+      "sha256": "d2a7995b793a8e43db0460bda1f0d023789387049b45cce488ef94463cc9a21a"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part10",
+      "size": 105629461,
+      "sha256": "437fb5efbcacf7377db2e8f338f554a616977b34d5fe3c09e272fdee49e4eff4"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part11",
+      "size": 105629461,
+      "sha256": "389abb9ea3a07b542e5ff2bbf72b4b59f450b394754e5a84c339b02f65151d88"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part12",
+      "size": 105629461,
+      "sha256": "7bc0bdfd9f066ff765396b54d70d900b1aa92bee07a6521e2c8a898b52b1d072"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part13",
+      "size": 105629461,
+      "sha256": "f7f09f9b2e3b177d72d06bd2746990d323f2d5b02208c9fefa4d2026eeb834ef"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part14",
+      "size": 105629461,
+      "sha256": "25556cffdfe7aebbe50022d8c61176c08fe1e21774bbe4f23eee02fccb2c555e"
+    },
+    {
+      "name": "ALL_RESEARCH.zip.part15",
+      "size": 105629449,
+      "sha256": "60cc0db8600f6de49cb5040f776592d208337c3a53bcaa90a19a91fcbf04bbb1"
+    }
+  ]
+}
