@@ -1,0 +1,142 @@
+{
+  "filename": "parallax_2050_10m.zip",
+  "size": 40800344,
+  "sha256": "2cb41d8697cc2eb6e990b7535811c3a246d41c164f62b3ac9611a31d67d6028d",
+  "parts": [
+    {
+      "name": "part01.json",
+      "part": 1,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "15a3bdca07ad34f064264bde6844fe265a5c0aefd945ced42dc2cedaabdf7397",
+      "git_blob_sha": "806c8a193cdcebb2454875917fcfb88a3dc4074c"
+    },
+    {
+      "name": "part02.json",
+      "part": 2,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "69df22493da7c62acc8c58accf47834f22955747be7796d1755a5b20f807c94b",
+      "git_blob_sha": "2c0e906b504be8deb03bab0dcfce62df21a600f1"
+    },
+    {
+      "name": "part03.json",
+      "part": 3,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "19d81a641a1910887af2f4d399711772f969bb30c67cc5ccc2a0468bb23ddf48",
+      "git_blob_sha": "83e79ad85e39fac8daa5ff25c2b331984b12d144"
+    },
+    {
+      "name": "part04.json",
+      "part": 4,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "ea81a389a5cc62d940079038c8f514a0cdf7b2ddbe6fc46a472438967c446c3c",
+      "git_blob_sha": "fc6b2a7abb6dbf6033ca7a20db13aeda42336d16"
+    },
+    {
+      "name": "part05.json",
+      "part": 5,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "5d6c330727643a45e3c377cdfa5345c9ae208379cc6c540608b236eb69ddc661",
+      "git_blob_sha": "9347afa734eca4b0d240f45e616085e07f7f8569"
+    },
+    {
+      "name": "part06.json",
+      "part": 6,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "da0ca25456b28d04ea3f8d9be8fa7330623f703daf302e21528a5b1fa1c04ea4",
+      "git_blob_sha": "ccd87f50b5dca2f85ab690ddca437643237b2aa6"
+    },
+    {
+      "name": "part07.json",
+      "part": 7,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "8846f77ac68a454bc2293a753047c4bdb3b02065dd94dfda595579ec4eb4b030",
+      "git_blob_sha": "b18b90dca124ba233cdb1622303b234bbdf9aa10"
+    },
+    {
+      "name": "part08.json",
+      "part": 8,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "07e1bbdae2c7fa44c6ba5f18e11107fd6ad83d1e1212568d46243f2d02f41b61",
+      "git_blob_sha": "d2d8ff4db415a6a70b718bacc8e726735b3a6d79"
+    },
+    {
+      "name": "part09.json",
+      "part": 9,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "3953ca2414ba5fd71a90e91cf83b6a2cd00223dd55905d592c7b5002912ebc93",
+      "git_blob_sha": "3e71581806bc4596d65cd4a27d6b7f82029d1936"
+    },
+    {
+      "name": "part10.json",
+      "part": 10,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "3e3c49ced518d71b2193272f7858cae9ac3a7a841fa0c018973bc5fde57287c4",
+      "git_blob_sha": "a63c71f935fc582b627e157377b7812fbffe2c0c"
+    },
+    {
+      "name": "part11.json",
+      "part": 11,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "0dc74c03d932bf49c6e425b59c4d59c3c5cd7efb40e68ab5345c544872cdfeda",
+      "git_blob_sha": "04982951a4c257ed1c01639975a6ddb5a1f39f08"
+    },
+    {
+      "name": "part12.json",
+      "part": 12,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "827d00c5a9fbaa9897508d60def566c50697135d44bfb295a385af6497b05a60",
+      "git_blob_sha": "f075f0cda78a86ea43c40271c4664680e086189b"
+    },
+    {
+      "name": "part13.json",
+      "part": 13,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "8a5391d5bf45d578da297b5bf34673fc1aa346c17ff78a184a59c1dc2d424c0c",
+      "git_blob_sha": "2058ac7375d0a25a9ed9cd84a34955b1544cdf5c"
+    },
+    {
+      "name": "part14.json",
+      "part": 14,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2720025,
+      "sha256": "9b5692aef342cca46b784de096c2cae728d5ced3d7072c8b46f4d690065e1409",
+      "git_blob_sha": "f3abb47736c81a6c8c90961a148b2639ca937e45"
+    },
+    {
+      "name": "part15.json",
+      "part": 15,
+      "start_line": 1,
+      "line_count": 443,
+      "size": 2719994,
+      "sha256": "a9098fd232c34227e691ff6da764564182505d39f60d2d2479c5161f00e807a6",
+      "git_blob_sha": "ea04269fcf702ef54dacb3c29f74790f9fb42a0f"
+    }
+  ]
+}
